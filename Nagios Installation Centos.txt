@@ -3,9 +3,9 @@
 3.yum install -y gcc glibc glibc-common wget unzip httpd php php-cli gd gd-devel openssl-devel net-snmp perl -y
 4. yum install -y make gettext autoconf net-snmp-utils epel-release automake
 5.cd /tmp
-6.wget -O nagioscore.tar.gz https://assets.nagios.com/downloads/nagioscore/releases/nagios-4.5.0.tar.gz
+6.wget -O nagioscore.tar.gz https://assets.nagios.com/downloads/nagioscore/releases/nagios-4.5.14.tar.gz
 7.tar xzf nagioscore.tar.gz
-8.cd nagios-4.5.0/
+8.cd nagios-4.5.14/
 9../configure
 10.make all
 11.make install-groups-users
