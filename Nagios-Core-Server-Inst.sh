@@ -4,7 +4,7 @@ sudo setenforce 0
 sudo yum install -y gcc glibc glibc-common wget unzip httpd php php-cli gd gd-devel openssl-devel net-snmp perl -y
 sudo yum install -y make gettext autoconf net-snmp-utils epel-release automake tar wget unzip
 cd /tmp
-wget -O nagioscore.tar.gz https://assets.nagios.com/downloads/nagioscore/releases/nagios-4.5.8.tar.gz
+wget -O nagioscore.tar.gz https://assets.nagios.com/downloads/nagioscore/releases/nagios-4.5.14.tar.gz
 tar xzf nagioscore.tar.gz
 cd nagios-4.5.8/
 sudo ./configure
