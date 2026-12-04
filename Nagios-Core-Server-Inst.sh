@@ -6,7 +6,7 @@ sudo yum install -y make gettext autoconf net-snmp-utils epel-release automake t
 cd /tmp
 wget -O nagioscore.tar.gz https://assets.nagios.com/downloads/nagioscore/releases/nagios-4.5.14.tar.gz
 tar xzf nagioscore.tar.gz
-cd nagios-4.5.8/
+cd nagios-4.5.14/
 sudo ./configure
 sudo make all
 sudo make install-groups-users
